@@ -44,7 +44,7 @@ You need three things: a **mini-router** (like a GL.iNet), an **old phone**, and
 1.  SSH into the router (`ssh root@192.168.8.1`). When prompted, enter the admin password you chose earlier. Then run the installer:
 
     ```bash
-    wget -O install.sh https://raw.githubusercontent.com/serphen/roborock-offline/main/install.sh && sh install.sh
+    wget -O install.sh https://raw.githubusercontent.com/serphen/roborock-offline/master/install.sh && sh install.sh
     ```
     *(The script will ask for your **Roborock email & password** to fetch the robot key. The request is sent directly to Roborock servers).*
 
