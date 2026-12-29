@@ -1,6 +1,9 @@
 What changed:
+
 -renaming the links, main->master
+
 -adding 2FA, now needed for Roborock servers
+
 -looks like its now not avoidable, you have to connect you Robot before connecting the router to the server
 (at least I have not found a way)
 
